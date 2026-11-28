@@ -8,7 +8,16 @@ The broader research project investigates three main results:
 - Quantitative realizations of finite exponent-set structures under explicit resource constraints.
 - Near-linear asymptotic lower bounds for the maximum exponent gap for every fixed prime, yielding an asymptotic growth exponent of one.
 
-The accompanying research manuscript and general Lean 4 formalization are being prepared for public release. The currently available repository materials document explicit counterexamples and reproducible certificates, as described below. They should not be mistaken for the forthcoming general formalization.
+## Published research — v1.0.0
+
+Released November 28, 2026: [Near-Linear Growth of Exponent Gaps in Subset Products](https://github.com/5mhffbt5nx-lab/A060957-Exponent-Gaps/releases/tag/v1.0.0).
+
+- [Expanded 53-page manuscript (PDF)](https://github.com/5mhffbt5nx-lab/A060957-Exponent-Gaps/releases/download/v1.0.0/Near-Linear_Growth_of_Exponent_Gaps_Expanded.pdf)
+- [Complete research and Lean 4 formalization package (ZIP)](https://github.com/5mhffbt5nx-lab/A060957-Exponent-Gaps/releases/download/v1.0.0/A060957_Paper1_GitHub_v1.0.zip)
+
+According to the release documentation, the package includes LaTeX sources, the Lean 4.36.0 development, pinned dependencies, verification records, theorem mappings and reproduction instructions. The recorded verification covers 124 compiled modules and 722 completed axiom audits, with no nonstandard axiom dependencies reported. The remaining semantic correspondence qualification concerning the degree-17 construction is documented in the release materials.
+
+The older counterexample certificates described below are separate from this general formalization.
 
 This is AI-assisted mathematical research, not yet peer reviewed. The original conjecture was previously disproved; this project does not claim priority for that disproof or global minimality of its counterexamples.
 
