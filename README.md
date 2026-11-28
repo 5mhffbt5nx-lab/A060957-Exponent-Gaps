@@ -1,6 +1,18 @@
-# Ang's subset-product interpolation conjecture (OEIS A060957)
+# Exponent Gaps in Subset Products (OEIS A060957)
 
-Research notes, explicit counterexamples and reproducible certificates. AI-assisted research; preliminary, not peer reviewed. The original conjecture was previously disproved; this repository documents explicit smaller constructions without claiming global minimality or priority.
+Quantitative and structural theory of exponent gaps in subset products, extending the study of Ang's subset-product interpolation conjecture (OEIS A060957).
+
+The broader research project investigates three main results:
+
+- A sharp threshold at degree three for the emergence of exponent gaps, with continuity of quadratic slices.
+- Quantitative realizations of finite exponent-set structures under explicit resource constraints.
+- Near-linear asymptotic lower bounds for the maximum exponent gap for every fixed prime, yielding an asymptotic growth exponent of one.
+
+The accompanying research manuscript and general Lean 4 formalization are being prepared for public release. The currently available repository materials document explicit counterexamples and reproducible certificates, as described below. They should not be mistaken for the forthcoming general formalization.
+
+This is AI-assisted mathematical research, not yet peer reviewed. The original conjecture was previously disproved; this project does not claim priority for that disproof or global minimality of its counterexamples.
+
+## Explicit counterexamples
 
 | n | p | Verification |
 |---:|---:|---|
